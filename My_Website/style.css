@@ -1,0 +1,316 @@
+/* 🌐 General Styles for All Pages */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🌐 Navbar */
+.navbar {
+  background: #222;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #00c6ff;
+}
+
+/* 🌐 Login Page */
+.login-body {
+  background: linear-gradient(135deg, #a8e6a3, #d4f8d4); /* light green gradient */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  text-align: center;
+}
+
+.login-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: #00c6ff;
+  box-shadow: 0px 0px 12px rgba(0, 198, 255, 0.6);
+  animation: pulse 1s infinite;
+}
+
+.btn {
+  background: linear-gradient(90deg, #0077cc, #00c6ff);
+  border: none;
+  color: #fff;
+  padding: 12px 24px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #005fa3, #009edb);
+  transform: scale(1.05);
+}
+
+/* 🌐 About Page */
+.about {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+  background: #016b6da8;
+  color: #0e0909;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.about h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+
+.about p {
+  font-size: 1.2rem;
+}
+
+.author-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid #00c6ff;
+}
+
+/* 🌐 Courses Page */
+.courses-container {
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.courses-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #0077cc;
+}
+
+.course {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.course:hover {
+  transform: scale(1.03);
+}
+
+.course h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.course ul {
+  list-style: none;
+  padding: 0;
+}
+
+.course ul li {
+  margin: 10px 0;
+}
+
+.course ul li a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.course ul li a:hover {
+  color: #ff6600;
+}
+
+.course ul li span {
+  font-style: italic;
+  color: #999;
+}
+
+/* 🌐 Contact Page */
+.contact {
+  width: 70%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #0077cc;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.contact input:focus, .contact textarea:focus {
+  border-color: #0077cc;
+}
+
+/* 🌐 Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px rgba(0, 198, 255, 0.6); }
+  50% { box-shadow: 0 0 20px rgba(0, 198, 255, 1); }
+  100% { box-shadow: 0 0 5px rgba(0, 198, 255, 0.6); }
+}
+/* Courses Page Styling */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(to right, #0077b6, #90e0ef);
+  color: white;
+  border-radius: 12px;
+  margin: 20px;
+  animation: fadeInDown 1.2s ease;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Courses Section */
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 2rem;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.course-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #0077b6;
+}
+
+.course-card .desc {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.lessons {
+  list-style: none;
+  padding: 0;
+}
+
+.lessons li {
+  margin: 8px 0;
+}
+
+.lessons a {
+  text-decoration: none;
+  color: #03045e;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.lessons a:hover {
+  color: #0077b6;
+}
+
+.coming-soon {
+  margin-top: 15px;
+  font-style: italic;
+  color: #ff6700;
+  font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

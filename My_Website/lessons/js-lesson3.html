@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Lesson 3 - DOM Manipulation</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="navbar">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../courses.html">Courses</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../index.html">Logout</a></li>
+    </ul>
+  </div>
+
+  <div class="courses-container">
+    <h1>JavaScript Lesson 3: DOM Manipulation</h1>
+    <p>DOM (Document Object Model) allows JS to interact with HTML elements dynamically.</p>
+
+    <h2>Step 1: Selecting Elements</h2>
+    <pre>
+document.getElementById("myId");
+document.querySelector(".myClass");
+    </pre>
+
+    <h2>Step 2: Changing Content</h2>
+    <pre>
+document.getElementById("demo").innerHTML = "Hello!";
+    </pre>
+
+    <h2>Step 3: Adding Events</h2>
+    <pre>
+document.getElementById("btn").addEventListener("click", function() {
+  alert("Button Clicked!");
+});
+    </pre>
+
+    <hr>
+    <p><strong>Download Notes:</strong></p>
+    <a href="../notes/js_notes.pdf" class="btn" download>Download PDF Notes</a>
+  </div>
+</body>
+</html>

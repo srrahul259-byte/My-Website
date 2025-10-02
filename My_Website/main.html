@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Main - AI Tech Site</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Login check -->
+  <script>
+    if (!localStorage.getItem('username')) { window.location.href = 'index.html'; }
+  </script>
+
+  <nav>
+    <ul>
+      <li><a href="main.html" class="active">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button id="toggleMode">🌙 Dark Mode</button>
+    <button onclick="logout()">🔓 Logout</button>
+  </nav>
+
+  <section class="hero">
+    <h1 id="typing"></h1>
+    <p>🚀 Building the Future with Web Development & Artificial Intelligence</p>
+  </section>
+
+  <section class="about-author">
+    <h2>👨‍💻 About the Author</h2>
+    <img src="images/rahul.jpg" alt="Rahul" class="author-photo">
+    <p>Hi, I’m <strong>Rahul</strong>, a passionate Web Developer and AI Expert.  
+       I love creating modern, intelligent websites and helping others learn coding & AI.  
+       This site is my contribution to free education for everyone interested in technology.</p>
+  </section>
+
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+</body>
+</html>

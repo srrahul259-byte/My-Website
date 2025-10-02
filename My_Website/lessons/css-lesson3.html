@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Lesson 3 - Flexbox & Grid</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="navbar">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../courses.html">Courses</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../index.html">Logout</a></li>
+    </ul>
+  </div>
+
+  <div class="courses-container">
+    <h1>CSS Lesson 3: Flexbox & Grid</h1>
+    <p>Flexbox and Grid are powerful layout systems in CSS.</p>
+
+    <h2>Step 1: Flexbox</h2>
+    <pre>
+.container {
+  display: flex;
+  gap: 10px;
+}
+    </pre>
+
+    <h2>Step 2: CSS Grid</h2>
+    <pre>
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+    </pre>
+
+    <hr>
+    <p><strong>Download Notes:</strong></p>
+    <a href="../notes/css_notes.pdf" class="btn" download>Download PDF Notes</a>
+  </div>
+</body>
+</html>
